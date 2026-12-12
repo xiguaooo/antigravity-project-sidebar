@@ -1,0 +1,10 @@
+{
+  "command": "node",
+  "args": [
+    "main.mjs"
+  ],
+  "restart_policy": "always",
+  "display_name": "Project Sidebar Daemon",
+  "description": "Lightweight CDP sidecar for Codex-style project grouping and concise title localization in Antigravity.",
+  "has_web_ui": false
+}

@@ -1,0 +1,7 @@
+{
+  "name": "antigravity-project-sidebar",
+  "displayName": "Project Sidebar",
+  "description": "Codex-style project-grouped conversation sidebar with Needs Input / Running / Unread strips, concise Chinese title localization, and drag-and-drop partitioning.",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg"
+}
